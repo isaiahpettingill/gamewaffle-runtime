@@ -1,5 +1,5 @@
 # GameWaffle web runtime
 
-This GitHub Pages site serves the standalone browser player from the [GameWaffle v0.3.4 release](https://github.com/isaiahpettingill/GameWaffle/releases/tag/v0.3.4). Open a GameWaffle cartridge from your device to play.
+[Open the GameWaffle Player](https://isaiahpettingill.github.io/gamewaffle-runtime/) to play a `.waffle` cartridge from your device.
 
-To update the site, replace `index.html` with the official `GameWaffle-Player.html` release asset and update the release link above.
+This Pages address opens the standalone player published by the [GameWaffle build workflow](https://github.com/isaiahpettingill/GameWaffle/actions/workflows/packages.yml). Standard releases include the same player as `GameWaffle-Player.html` alongside the web editor bundle.
